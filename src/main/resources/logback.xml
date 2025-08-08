@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<configuration>
+    <property name="DEV_HOME" value="./plum-logs"/>
+    <property name="APP_NAME" value="plum-log"/>
+    <include resource="logback-spring.xml"/>
+</configuration>
